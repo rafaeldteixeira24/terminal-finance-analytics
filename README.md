@@ -40,8 +40,8 @@ source venv/bin/activate
 Instale as dependencias:
 Bash
 pip install -r requirements.txt
-Execute a aplicacao:
 
+Execute a aplicacao:
 Bash
 python dashboard.py
 
