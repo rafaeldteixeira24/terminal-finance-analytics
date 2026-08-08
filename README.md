@@ -25,3 +25,24 @@ O objetivo do projeto foi praticar consumo de APIs, manipulacao de dados tempora
 ```bash
 git clone [https://github.com/rafaeldteixeira24/terminal-finance-analytics.git](https://github.com/rafaeldteixeira24/terminal-finance-analytics.git)
 cd terminal-finance-analytics
+
+Crie e ative o ambiente virtual:
+Windows (PowerShell):
+PowerShell
+python -m venv venv
+.\venv\Scripts\activate
+
+Linux/macOS:
+Bash
+python3 -m venv venv
+source venv/bin/activate
+
+Instale as dependencias:
+Bash
+pip install -r requirements.txt
+Execute a aplicacao:
+
+Bash
+python dashboard.py
+
+Licenca Este projeto foi desenvolvido para fins educacionais e de portfolio.
